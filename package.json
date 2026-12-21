@@ -1,0 +1,17 @@
+{
+  "name": "fusion-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets an AI agent drive Autodesk Fusion through a small add-in: run Python, capture views, export 3MF/STL",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "fusion-mcp": "src/mcp.ts"
+  },
+  "scripts": {
+    "mcp": "node src/mcp.ts",
+    "test": "node --test test/*.test.ts"
+  }
+}

@@ -1,0 +1,13 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "addin",
+	"id": "b3e1a7d4-5c2f-4f8e-a961-0d7c4e2b8f15",
+	"author": "fusion-mcp",
+	"description": {
+		"": "Lets fusion-mcp (an AI agent over MCP) run Python in Fusion on 127.0.0.1 to build, capture and export designs"
+	},
+	"version": "0.1.0",
+	"runOnStartup": true,
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
